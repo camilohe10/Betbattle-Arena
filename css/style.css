@@ -1,0 +1,686 @@
+/* --- Estilos Generales BetBattle Arena --- */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a; /* Fondo oscuro general para contraste */
+    color: #f8fafc;
+    padding-top: 75px; /* Espacio para que el contenido no quede oculto bajo la barra fija */
+}
+
+/* --- Barra de Navegación Fija --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #f8f9fa; /* Fondo claro limpio exacto al de la referencia */
+    border-bottom: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.nav-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+}
+
+/* Contenedor del logotipo y el texto */
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Espacio entre el logo y el texto */
+    padding: 4px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #212529; /* Color inicial del texto */
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Tamaño de la imagen del logo */
+.logo-img {
+    height: 40px; 
+    width: auto;
+    display: block;
+}
+
+/* Efecto al pasar el mouse: se ilumina de azul, sombra y contracción */
+.nav-brand:hover {
+    color: #0d6efd; /* El texto se vuelve azul */
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3); /* Sombra azulada */
+    transform: scale(0.95); /* Efecto de contracción */
+}
+
+/* Menú centralizado */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); /* Centra perfectamente los enlaces en pantallas grandes */
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 8px;
+    align-items: center;
+}
+
+.nav-link {
+    color: #495057;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 400;
+    padding: 8px 14px;
+    transition: color 0.15s ease-in-out;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #212529;
+}
+
+/* Menú Desplegable (Dropdown) tipo Tienda */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    list-style: none;
+    padding: 8px 0;
+    margin: 0;
+    min-width: 220px;
+    z-index: 1001;
+    border-radius: 4px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block; /* Muestra el menú al pasar el cursor */
+}
+
+.dropdown-item {
+    display: block;
+    padding: 8px 16px;
+    color: #212529;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    color: #0d6efd;
+}
+
+.dropdown-divider {
+    border: none;
+    border-top: 1px solid #dee2e6;
+    margin: 4px 0;
+}
+
+/* Botón del Carrito alineado a la derecha */
+.nav-right {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.btn-cart {
+    background-color: transparent;
+    border: 1px solid #212529;
+    color: #212529;
+    padding: 6px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.btn-cart:hover {
+    background-color: #212529;
+    color: #ffffff;
+}
+
+.badge {
+    background-color: #212529;
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.btn-cart:hover .badge {
+    background-color: #ffffff;
+    color: #212529;
+}
+
+/* Sección de contenido */
+.main-content {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* --- Estilos de la Sección de Torneos --- */
+.tournaments-section {
+    max-width: 1250px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.tournaments-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.tournaments-header h2 {
+    color: #f8fafc;
+    font-size: 1.5rem;
+}
+
+/* Botones de las flechas horizontales */
+.carousel-arrows {
+    display: flex;
+    gap: 10px;
+}
+
+.arrow-btn {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    color: #f8fafc;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.arrow-btn:hover {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+/* Contenedor del desplazamiento horizontal */
+.tournaments-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 15px;
+    scrollbar-width: thin;
+    scrollbar-color: #0d6efd #1e293b;
+}
+
+.tournaments-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.tournaments-container::-webkit-scrollbar-thumb {
+    background-color: #0d6efd;
+    border-radius: 4px;
+}
+
+/* Define un ancho fijo para cada tarjeta en el carrusel */
+.tournament-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 280px; /* Ancho de la tarjeta */
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.tournament-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Contenedor de la imagen con altura fija y controlada */
+.card-img-container {
+    width: 100%;
+    height: 160px; /* Altura fija para que no crezcan demasiado */
+    overflow: hidden;
+    position: relative;
+    background-color: #e9ecef;
+}
+
+/* Hace que la imagen encaje perfectamente sin deformarse ni estirarse */
+.card-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center;
+    display: block;
+}
+
+.card-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(0, 0, 0, 0.75);
+    color: #ffffff;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    z-index: 2;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Cuerpo de la tarjeta */
+.card-body {
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.card-body h3 {
+    font-size: 1.05rem;
+    margin: 0 0 5px 0;
+    color: #212529;
+    width: 100%;
+}
+
+.stars {
+    color: #ffc107;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    width: 100%;
+}
+
+.price-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 5px 0 10px 0;
+    width: 100%;
+}
+
+.tournament-price, 
+.tournament-price-active {
+    color: #212529;
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.tournament-old {
+    text-decoration: line-through;
+    color: #6c757d;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.btn-action {
+    display: inline-block;
+    border: 1px solid #212529;
+    color: #212529;
+    padding: 6px 16px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    margin-top: auto; /* Empuja el botón siempre al fondo de la tarjeta */
+}
+
+.tournament-card:hover .btn-action {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border-color: #0d6efd;
+}
+
+/* Contenedor principal de la sección de ganadores */
+.winners-section {
+    max-width: 1200px;
+    margin: 50px auto 80px auto;
+    padding: 0 20px;
+}
+
+.winners-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.winners-header h2 {
+    color: #ffffff;
+    font-size: 26px;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.winners-header p {
+    color: #a0aec0;
+    font-size: 14px;
+}
+
+/* Cuadrícula fija (no carrusel) de 3 columnas */
+.winners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+/* Tarjeta individual */
+.winner-card {
+    background: #1a202c; /* Tono oscuro acorde a tu diseño */
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #2d3748;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.winner-card:hover {
+    transform: translateY(-5px);
+    border-color: #3182ce;
+}
+
+/* Contenedor de la imagen del premio */
+.winner-img-container {
+    width: 100%;
+    height: 180px;
+    position: relative;
+    overflow: hidden;
+}
+
+.winner-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Insignia flotante con el pozo del premio */
+.prize-tag {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: rgba(49, 130, 206, 0.9);
+    color: #ffffff;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* Información interior de la tarjeta */
+.winner-info {
+    padding: 20px;
+}
+
+.winner-info h3 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.category-name {
+    color: #a0aec0;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* Caja destacada del campeón actual */
+.champion-box {
+    display: flex;
+    align-items: center;
+    background: #2d3748;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border-left: 4px solid #ecc94b; /* Toque dorado para el trofeo */
+}
+
+.trophy-icon {
+    font-size: 22px;
+    margin-right: 12px;
+}
+
+.champion-box div {
+    display: flex;
+    flex-direction: column;
+}
+
+.champion-box strong {
+    color: #e2e8f0;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.player-name {
+    color: #ecc94b; /* Color resaltado para el ganador */
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Contenedor general */
+.main-content {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Estilo de la tarjeta moderna y elegante */
+.hero-card {
+    background: #1a202c; /* Fondo oscuro idéntico a tus otras tarjetas */
+    border: 1px solid #2d3748; /* Borde sutil y limpio */
+    border-radius: 16px; /* Esquinas redondeadas */
+    padding: 40px 30px;
+    max-width: 850px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); /* Sombra elegante para darle profundidad */
+    transition: border-color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por la tarjeta */
+.hero-card:hover {
+    border-color: #3182ce; /* Toque azul neón al hacer hover */
+}
+
+/* Título dentro de la tarjeta */
+.hero-card h1.hero-title {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Eslogan llamativo */
+.hero-slogan {
+    color: #3182ce;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+/* Texto descriptivo */
+.hero-description {
+    color: #a0aec0;
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Estilos del Footer Profesional */
+.site-footer {
+    background-color: #0b1120; /* Tono más oscuro que el fondo principal */
+    color: #cbd5e0;
+    padding-top: 50px;
+    border-top: 2px solid #1e293b;
+    font-size: 13px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    padding: 0 20px 40px 20px;
+}
+
+.footer-col h3 {
+    color: #f7fafc;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    letter-spacing: 0.5px;
+    border-left: 3px solid #3182ce;
+    padding-left: 8px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    color: #a0aec0;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-col ul li a:hover {
+    color: #3182ce;
+    text-decoration: underline;
+}
+
+.footer-legal-text,
+.footer-schedule,
+.footer-schedule-note,
+.footer-contact-text,
+.footer-contact-info {
+    color: #a0aec0;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.footer-schedule strong,
+.footer-contact-info strong {
+    color: #e2e8f0;
+}
+
+/* Iconos de Redes Sociales */
+.footer-socials {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: #1e293b;
+    color: #ffffff;
+    border-radius: 50%;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.footer-socials a:hover {
+    background: #3182ce;
+    transform: translateY(-2px);
+}
+
+/* Barra Inferior (Pagos y Copyright) */
+.footer-bottom {
+    background: #070a14;
+    border-top: 1px solid #1e293b;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.footer-payments {
+    max-width: 1200px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-payments span {
+    color: #a0aec0;
+    font-weight: 600;
+}
+
+.payment-badges {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.badge {
+    background: #ffffff;
+    color: #1a202c;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.badge.nequi {
+    background: #8e0075; /* Color característico de Nequi */
+    color: #ffffff;
+}
+
+.footer-copyright p {
+    color: #64748b;
+    font-size: 12px;
+}

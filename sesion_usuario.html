@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/sesion_usuario.css">
+    <title>Panel de Torneo - BetBattle Arena</title>
+</head>
+<body>
+
+    <!-- Barra de Navegación Fija (Modo Usuario Autenticado) -->
+    <header class="navbar">
+        <div class="nav-container">
+            <!-- Perfil del Usuario Conectado -->
+            <a class="nav-brand" href="sesion_usuario.html">
+                <img src="img/logo.png" alt="BetBattle Arena logo" class="logo-img">
+                <span class="user-welcome">Hola, Campeón</span>
+            </a>
+
+            <!-- Menú central -->
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link active" href="sesion_usuario.html">Mi Torneo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Resultado de Apuestas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Cerrar Sesión</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botón del Carro / Menú de Pago -->
+            <div class="nav-right">
+                <button id="cartNavBtn" class="btn-cart cart-btn-nav" onclick="toggleCartDrawer()">
+                    🛒 Carro <span id="cartCount" class="badge">1</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal: Detalle del Torneo Seleccionado -->
+    <main class="main-content">
+        <div class="tournament-detail-container">
+            
+            <!-- Columna Izquierda: Imagen y Estado del Torneo -->
+            <div class="tournament-media">
+                <div class="card-badge-large">Especial Seleccionado</div>
+                <img src="img/torneo1.jpeg" alt="Torneo Relámpago 1v1" class="detail-img">
+                <div class="prize-pool-box">
+                    <span>Pozo Estimado en Premios:</span>
+                    <strong>$1,200.00 USD</strong>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Información Técnica, Fechas y Reglas -->
+            <div class="tournament-info-box">
+                <h1 class="detail-title">Torneo Relámpago 1v1</h1>
+                <p class="detail-category">Modo: PvP Directo / Eliminación Directa</p>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">📅 Fecha de Evento:</span>
+                        <span class="info-value">Miércoles, 10 de Septiembre de 2026</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">⏰ Hora de Inicio:</span>
+                        <span class="info-value">11:00 PM (Hora Colombia)</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">💵 Valor de Inscripción:</span>
+                        <span class="info-value price-highlight">$40.00 USD</span>
+                    </div>
+                </div>
+
+                <!-- Reglas y Normas -->
+                <div class="rules-section">
+                    <h3>Reglas y Normas Oficiales de la Arena</h3>
+                    <ul class="rules-list">
+                        <li><strong>Check-in Obligatorio:</strong> Los participantes deben conectarse 15 minutos antes de la hora estipulada.</li>
+                        <li><strong>Fair Play:</strong> Cualquier uso de software externo, hacks o bugs comprobados causará descalificación inmediata y baneo permanente.</li>
+                        <li><strong>Conectividad:</strong> Es responsabilidad del competidor contar con una red estable; no hay reprogramaciones por desconexión.</li>
+                        <li><strong>Validación de Identidad:</strong> La cuenta debe coincidir con el documento registrado en el sistema KYC.</li>
+                    </ul>
+                </div>
+
+                <!-- Botón de Acción Principal -->
+                <div class="action-container">
+                    <button class="btn-start-bet" onclick="toggleCartDrawer()">Iniciar Apuesta</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Menú Lateral Desplegable de Pago (Cart Drawer) -->
+    <div id="cartDrawer" class="cart-drawer">
+        <div class="cart-header">
+            <h2>Resumen de Inscripción</h2>
+            <button class="close-drawer" onclick="toggleCartDrawer()">×</button>
+        </div>
+        <div class="cart-body">
+            <div class="cart-item-row">
+                <span>Torneo Relámpago 1v1 (Inscripción)</span>
+                <strong>$40.00 USD</strong>
+            </div>
+            <hr class="cart-divider">
+            <div class="cart-total-row">
+                <span>Total a Pagar:</span>
+                <strong class="total-price">$40.00 USD</strong>
+            </div>
+            <p class="cart-note">Al hacer clic en comprar, serás redirigido de forma segura a nuestra pasarela de pagos avalada.</p>
+        </div>
+        <div class="cart-footer">
+            <button class="btn-buy" onclick="window.location.href='https://www.payu.com'">Comprar e Inscribirme</button>
+        </div>
+    </div>
+    <div id="cartOverlay" class="cart-overlay" onclick="toggleCartDrawer()"></div>
+
+    <!-- Script sencillo para controlar la apertura y cierre del menú lateral de pago -->
+    <script>
+        function toggleCartDrawer() {
+            const drawer = document.getElementById('cartDrawer');
+            const overlay = document.getElementById('cartOverlay');
+            drawer.classList.toggle('open');
+            overlay.classList.toggle('open');
+        }
+    </script>
+
+</body>
+</html>

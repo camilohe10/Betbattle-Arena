@@ -1,0 +1,231 @@
+/* Estilos Generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 480px;
+}
+
+.back-home {
+    display: inline-block;
+    color: #a0aec0;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 20px;
+    transition: color 0.2s;
+}
+
+.back-home:hover {
+    color: #3182ce;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.auth-header h1 {
+    font-size: 28px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.auth-header p {
+    color: #3182ce;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.auth-box {
+    background: #1a202c;
+    border: 1px solid #2d3748;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.auth-tabs {
+    display: flex;
+    margin-bottom: 25px;
+    background: #2d3748;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.tab-btn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #a0aec0;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.tab-btn.active {
+    background: #3182ce;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.auth-form {
+    display: none;
+}
+
+.auth-form.active {
+    display: block;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    color: #cbd5e0;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.input-group input[type="text"],
+.input-group input[type="email"],
+.input-group input[type="password"],
+.input-group input[type="tel"] {
+    width: 100%;
+    padding: 11px 14px;
+    background: #0f172a;
+    border: 1px solid #2d3748;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #3182ce;
+}
+
+.input-with-action {
+    display: flex;
+    gap: 8px;
+}
+
+.input-with-action input {
+    flex: 1;
+}
+
+.action-btn {
+    background: #2b6cb0;
+    border: none;
+    color: #ffffff;
+    padding: 0 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.action-btn:hover {
+    background: #3182ce;
+}
+
+input[type="file"] {
+    background: #0f172a;
+    border: 1px solid #2d3748;
+    border-radius: 8px;
+    color: #a0aec0;
+    padding: 6px;
+    width: 100%;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+input[type="file"]::file-selector-button {
+    background: #2b6cb0;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 8px;
+    font-weight: 600;
+}
+
+.input-hint {
+    display: block;
+    font-size: 11px;
+    color: #718096;
+    margin-top: 4px;
+}
+
+.captcha-box {
+    display: flex;
+    align-items: center;
+    background: #0f172a;
+    border: 1px solid #2d3748;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    gap: 12px;
+}
+
+.captcha-box input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #3182ce;
+    cursor: pointer;
+}
+
+.captcha-box label {
+    margin: 0;
+    color: #e2e8f0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 12px;
+    background: #3182ce;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    margin-top: 5px;
+}
+
+.auth-btn:hover {
+    background: #2b6cb0;
+}
+
+.auth-btn:active {
+    transform: scale(0.98);
+}

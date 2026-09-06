@@ -1,0 +1,393 @@
+/* Estilos Generales del Panel de Usuario */
+body {
+    background-color: #0f111a;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding-top: 80px; /* Espacio para la barra fija */
+}
+
+/* ==========================================
+   CORRECCIÓN Y ESTILOS DE LA BARRA DE NAVEGACIÓN
+   ========================================== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #121520;
+    border-bottom: 1px solid #2a2e43;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Estilo del Logotipo y Saludo */
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* ¡AQUÍ ESTABA EL ERROR DEL LOGO GIGANTE! Forzamos un tamaño adecuado */
+.logo-img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.user-welcome {
+    color: #48bb78;
+    font-size: 0.95rem;
+}
+
+/* Menú Central */
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #cbd5e0;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #e94560;
+}
+
+/* Botón del Carro en la Barra */
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+.btn-cart {
+    background-color: #222639;
+    color: #ffffff;
+    border: 1px solid #3b4261;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.3s;
+}
+
+.btn-cart:hover {
+    background-color: #2a2e43;
+}
+
+.badge {
+    background-color: #e94560;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+}
+
+/* Contenedor de Detalle del Torneo */
+.tournament-detail-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    background: #181b28;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    padding: 30px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    border: 1px solid #2a2e43;
+}
+
+.tournament-media {
+    position: relative;
+}
+
+.detail-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #3b4261;
+}
+
+.card-badge-large {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #e94560;
+    color: white;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.prize-pool-box {
+    margin-top: 20px;
+    background: #222639;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 4px solid #e94560;
+}
+
+.prize-pool-box span {
+    display: block;
+    font-size: 0.9rem;
+    color: #a0aec0;
+}
+
+.prize-pool-box strong {
+    font-size: 1.4rem;
+    color: #48bb78;
+}
+
+/* Información del Torneo */
+.detail-title {
+    font-size: 2rem;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.detail-category {
+    color: #a0aec0;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.info-grid {
+    display: grid;
+    gap: 15px;
+    margin-bottom: 25px;
+    background: #222639;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.info-label {
+    color: #cbd5e0;
+}
+
+.price-highlight {
+    color: #48bb78;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Reglas */
+.rules-section {
+    margin-bottom: 30px;
+}
+
+.rules-section h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #e94560;
+}
+
+.rules-list {
+    padding-left: 20px;
+    color: #cbd5e0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.rules-list li {
+    margin-bottom: 6px;
+}
+
+/* Botón Iniciar Apuesta */
+.action-container {
+    text-align: right;
+}
+
+.btn-start-bet {
+    background-color: #e94560;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+    width: 100%;
+}
+
+.btn-start-bet:hover {
+    background-color: #d63851;
+    transform: translateY(-2px);
+}
+
+/* Menú Lateral Desplegable (Cart Drawer) */
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 380px;
+    height: 100%;
+    background: #181b28;
+    box-shadow: -5px 0 25px rgba(0,0,0,0.5);
+    transition: right 0.4s ease;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    border-left: 1px solid #2a2e43;
+}
+
+.cart-drawer.open {
+    right: 0;
+}
+
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 999;
+}
+
+.cart-overlay.open {
+    visibility: visible;
+    opacity: 1;
+}
+
+.cart-header {
+    padding: 20px;
+    background: #222639;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #2a2e43;
+}
+
+.cart-header h2 {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.close-drawer {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.cart-body {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.cart-item-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.cart-divider {
+    border: 0;
+    border-top: 1px solid #2a2e43;
+    margin: 15px 0;
+}
+
+.cart-total-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.total-price {
+    color: #48bb78;
+}
+
+.cart-note {
+    font-size: 0.8rem;
+    color: #a0aec0;
+    line-height: 1.4;
+}
+
+.cart-footer {
+    padding: 20px;
+    background: #222639;
+    border-top: 1px solid #2a2e43;
+}
+
+.btn-buy {
+    background-color: #48bb78;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-buy:hover {
+    background-color: #38a169;
+}
+
+/* Responsividad para pantallas móviles */
+@media (max-width: 768px) {
+    .tournament-detail-container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        margin: 20px 10px;
+    }
+    .cart-drawer {
+        width: 100%;
+        right: -100%;
+    }
+}

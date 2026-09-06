@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>BetBattle Arena</title>
+</head>
+<body>
+
+    <!-- Barra de Navegación Fija -->
+    <header class="navbar">
+        <div class="nav-container">
+            <!-- Logotipo / Inicio de sesión -->
+            <!-- Logotipo / Inicio de sesión -->
+            <a class="nav-brand" href="sesion.html">
+            <img src="img/logo.png" alt="BetBattle Arena logo" class="logo-img">
+            <span>Inicio de sesion</span>
+            </a>
+
+            <!-- Menú central -->
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link active" href="#">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Resultado de Apuestas</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#">Preguntas ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">¿Qué es?</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">¿Cómo jugar?</a></li>
+                            <li><a class="dropdown-item" href="#">Información del Comercio</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Botón del Carro que redirige a sesión -->
+            <div class="nav-right">
+          <a href="sesion.html" id="cartNavBtn" class="btn-cart cart-btn-nav" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">
+            🛒 Carro <span id="cartCount" class="badge">0</span>
+          </a>
+        </div>
+    </header>
+
+ <!-- Contenido Principal -->
+ <main class="main-content">
+    <div class="hero-card">
+        <h1 class="hero-title">BetBattle Arena</h1>
+        <p class="hero-slogan">Donde tu habilidad se convierte en dinero real: compite limpio, gana en grande.</p>
+        <p class="hero-description">
+            Olvídate de las monedas virtuales que se quedan en la pantalla. Aquí juegas con dinero real y te pagamos con dinero real. Transparencia, seguridad y premios tangibles en cada partida.
+        </p>
+    </div>
+ </main>
+
+    <!-- Sección: Salón de la Fama y Premios por Competición -->
+ <section class="winners-section">
+    <div class="winners-header">
+        <h2>Salón de la Fama & Premios por Competición</h2>
+        <p>Conoce los botines acumulados y los campeones que ya dejaron su huella en la arena.</p>
+    </div>
+
+    <div class="winners-grid">
+        
+        <!-- Tarjeta 1: Copa BetBattle VIP -->
+        <div class="winner-card">
+            <div class="winner-img-container">
+                <img src="img/ganador1.png" alt="Copa BetBattle VIP">
+                <span class="prize-tag">Pozo: $5,000 USD</span>
+            </div>
+            <div class="winner-info">
+                <h3>Copa BetBattle VIP</h3>
+                <p class="category-name">Modo: Battle Royale / Escuadras</p>
+                <div class="champion-box">
+                    <span class="trophy-icon">🏆</span>
+                    <div>
+                        <strong>Campeón Actual:</strong>
+                        <span class="player-name">Team Nebula [NBL]</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2: Torneo Relámpago 1v1 -->
+        <div class="winner-card">
+            <div class="winner-img-container">
+                <img src="img/ganador2.png" alt="Torneo Relámpago 1v1">
+                <span class="prize-tag">Pozo: $1,200 USD</span>
+            </div>
+            <div class="winner-info">
+                <h3>Torneo Relámpago 1v1</h3>
+                <p class="category-name">Modo: PvP Directo</p>
+                <div class="champion-box">
+                    <span class="trophy-icon">🏆</span>
+                    <div>
+                        <strong>Campeón Actual:</strong>
+                        <span class="player-name">AlexPro_99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3: Desafío Leyendas -->
+        <div class="winner-card">
+            <div class="winner-img-container">
+                <img src="img/ganador3.png" alt="Desafío Leyendas">
+                <span class="prize-tag">Pozo: $3,500 USD</span>
+            </div>
+            <div class="winner-info">
+                <h3>Desafío Leyendas</h3>
+                <p class="category-name">Modo: Estrategia / MOBA</p>
+                <div class="champion-box">
+                    <span class="trophy-icon">🏆</span>
+                    <div>
+                        <strong>Campeón Actual:</strong>
+                        <span class="player-name">CyberTitans</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+ </section>
+
+ </body>
+
+ <!-- Sección de Torneos Desplazable -->
+ <section class="tournaments-section">
+    <div class="tournaments-header">
+        <h2>Torneos Activos en la Arena</h2>
+        <div class="carousel-arrows">
+            <button class="arrow-btn" id="scrollLeft">&#10094;</button>
+            <button class="arrow-btn" id="scrollRight">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- Carrusel Horizontal -->
+    <div class="tournaments-container" id="tournamentsContainer">
+        
+        <!-- Tarjeta de Torneo 1 -->
+        <a href="sesion.html" class="tournament-card">
+            <div class="card-img-container">
+                <img src="img/torneo1.jpeg" alt="Torneo Relámpago 1v1">
+            </div>
+            <div class="card-body">
+                <h3>Torneo Relámpago 1v1</h3>
+                <p class="tournament-price">$40.00 - $80.00</p>
+                <span class="btn-action">Ver opciones</span>
+            </div>
+        </a>
+
+        <!-- Tarjeta de Torneo 2 -->
+        <a href="sesion.html" class="tournament-card">
+            <div class="card-img-container">
+                <div class="card-badge">Arena</div>
+                <img src="img/torneo2.jpeg" alt="Batalla Escuadras Pro">
+            </div>
+            <div class="card-body">
+                <h3>Batalla Escuadras Pro</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price-wrapper">
+                    <span class="tournament-old">$20.00</span>
+                    <span class="tournament-price-active">$18.00</span>
+                </div>
+                <span class="btn-action">Unirse a la Arena</span>
+            </div>
+        </a>
+
+        <!-- Tarjeta de Torneo 3 -->
+        <a href="sesion.html" class="tournament-card">
+            <div class="card-img-container">
+                <div class="card-badge">Especial</div>
+                <img src="img/torneo3.jpeg" alt="Copa BetBattle VIP">
+            </div>
+            <div class="card-body">
+                <h3>Copa BetBattle VIP</h3>
+                <div class="price-wrapper">
+                    <span class="tournament-old">$50.00</span>
+                    <span class="tournament-price-active">$25.00</span>
+                </div>
+                <span class="btn-action">Unirse a la Arena</span>
+            </div>
+        </a>
+
+        <!-- Tarjeta de Torneo 4 -->
+        <a href="sesion.html" class="tournament-card">
+            <div class="card-img-container">
+                <img src="img/torneo4.jpeg" alt="Desafío Leyendas">
+            </div>
+            <div class="card-body">
+                <h3>Desafío Leyendas</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price-wrapper">
+                    <span class="tournament-price-active">$40.00</span>
+                </div>
+                <span class="btn-action">Unirse a la Arena</span>
+            </div>
+        </a>
+
+        <!-- Tarjeta de Torneo 5 -->
+        <a href="sesion.html" class="tournament-card">
+            <div class="card-img-container">
+                <img src="img/torneo1.jpeg" alt="Deathmatch Nocturno">
+            </div>
+            <div class="card-body">
+                <h3>Deathmatch Nocturno</h3>
+                <div class="price-wrapper">
+                    <p class="tournament-price" style="margin:0;">$60.00</p>
+                </div>
+                <span class="btn-action">Ver opciones</span>
+            </div>
+        </a>
+
+    </div>
+ </section>
+
+ <!-- Script sencillo para que funcionen las flechas del carrusel -->
+ <script>
+    const container = document.getElementById('tournamentsContainer');
+    document.getElementById('scrollLeft').addEventListener('click', () => {
+        container.scrollBy({ left: -320, behavior: 'smooth' });
+    });
+    document.getElementById('scrollRight').addEventListener('click', () => {
+        container.scrollBy({ left: 320, behavior: 'smooth' });
+    });
+ </script>
+
+ <!-- Footer Profesional - BetBattle Arena -->
+ <footer class="site-footer">
+    <div class="footer-container">
+        
+        <!-- Columna 1: Juego Responsable / Legal -->
+        <div class="footer-col">
+            <h3>Juego Responsable</h3>
+            <ul>
+                <li><a href="#">Instructivo autoexclusión</a></li>
+                <li><a href="#">Test de autoevaluación</a></li>
+                <li><a href="#">Autoexclusión</a></li>
+                <li><a href="#">Sitio: Toma el control</a></li>
+            </ul>
+            <p class="footer-legal-text">
+                BetBattle Arena y sus mecánicas de competencia con dinero real están reguladas bajo estándares de seguridad avanzados. Prohibida la participación de menores de edad.
+            </p>
+            <p class="footer-legal-text">
+                <strong>Contrato de Operación:</strong> Licencia No. BA-2026-AR<br>
+                Vigencia activa en la plataforma.
+            </p>
+        </div>
+
+        <!-- Columna 2: Mapa de Navegación -->
+        <div class="footer-col">
+            <h3>Mapa de Navegación</h3>
+            <ul>
+                <li><a href="#">¿Qué es BetBattle Arena?</a></li>
+                <li><a href="#">Reglamento de la Arena</a></li>
+                <li><a href="#">Política de Tratamiento de Datos</a></li>
+                <li><a href="#">Procedimiento de pago de premios</a></li>
+                <li><a href="#">Puntos de verificación</a></li>
+                <li><a href="#">Preguntas frecuentes (FAQ)</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna 3: Horarios y Torneos -->
+        <div class="footer-col">
+            <h3>Días de Torneos</h3>
+            <p class="footer-schedule"><strong>Ligas EA Sports FC / Futsal:</strong> Lunes, miércoles y sábados entre las 11:00 p.m. y las 11:15 p.m.</p>
+            <p class="footer-schedule"><strong>Batallas de Arena:</strong> Lunes a jueves a las 11:00 p.m.</p>
+            <p class="footer-schedule-note">Todas las finales de torneo se transmiten en vivo a través de nuestra plataforma oficial.</p>
+        </div>
+
+        <!-- Columna 4: Contacto y Redes -->
+        <div class="footer-col">
+            <h3>Contacto y PQRS</h3>
+            <p class="footer-contact-text">Si requiere contactarse con nosotros o radicar una PQRS verbal o escrita, utilice nuestros canales oficiales:</p>
+            <p class="footer-contact-info">📍 Centro Tecnológico Arena<br>Bogotá / Medellín, Colombia.</p>
+            <p class="footer-contact-info">📞 Línea de Soporte: 01 8000 999 888</p>
+            <p class="footer-contact-info">✉️ soporte@betbattlearena.com</p>
+
+            <!-- Redes Sociales (Simuladas con texto o iconos limpios) -->
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram">IG</a>
+                <a href="#" aria-label="Facebook">FB</a>
+                <a href="#" aria-label="Twitter">X</a>
+                <a href="#" aria-label="YouTube">YT</a>
+                <a href="#" aria-label="TikTok">TK</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Barra Inferior: Métodos de Pago y Copyright -->
+    <div class="footer-bottom">
+        <div class="footer-payments">
+            <span>Métodos de Pago Seguros:</span>
+            <div class="payment-badges">
+                <span class="badge">PayU</span>
+                <span class="badge">PSE</span>
+                <span class="badge">VISA</span>
+                <span class="badge">Mastercard</span>
+                <span class="badge nequi">Nequi</span>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>Copyright © BetBattle Arena 2026. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</body>
+</html>

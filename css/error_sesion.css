@@ -1,0 +1,99 @@
+/* ==========================================
+   ESTILOS: CENTRADO Y DISEÑO DE ERROR
+   ========================================== */
+
+body.error-body {
+    background-color: #0f111a !important;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.error-card-box {
+    background-color: #181b28;
+    border: 1px solid #2a2e43;
+    border-radius: 12px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 440px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    box-sizing: border-box;
+}
+
+.error-icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: rgba(233, 69, 96, 0.15);
+    border: 2px solid #e94560;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px auto;
+    font-size: 2rem;
+}
+
+.error-card-box .error-title {
+    font-size: 1.8rem;
+    color: #e94560;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.error-card-box .error-message {
+    color: #a0aec0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.error-card-box .error-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.error-card-box .btn-retry {
+    background-color: #e94560;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    display: block;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 12px rgba(233, 69, 96, 0.3);
+}
+
+.error-card-box .btn-retry:hover {
+    background-color: #d63851;
+    transform: translateY(-2px);
+}
+
+.error-card-box .btn-home {
+    background-color: #222639;
+    color: #cbd5e0;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    border: 1px solid #3b4261;
+    display: block;
+    transition: background 0.3s ease;
+}
+
+.error-card-box .btn-home:hover {
+    background-color: #2a2e43;
+    color: #ffffff;
+}

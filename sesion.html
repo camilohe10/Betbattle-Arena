@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso y Verificación - BetBattle Arena</title>
+    <!-- Enlazamos el CSS exclusivo para esta vista -->
+    <link rel="stylesheet" href="css/sesion.css">
+</head>
+<body>
+
+    <div class="auth-container">
+        <!-- Botón para regresar al index -->
+        <a href="index.html" class="back-home">← Volver al inicio</a>
+
+        <!-- Encabezado de la marca -->
+        <div class="auth-header">
+            <h1>BetBattle Arena</h1>
+            <p>El poder de competir con dinero real</p>
+        </div>
+
+        <!-- Contenedor de Formularios -->
+        <div class="auth-box">
+            <!-- Pestañas de Navegación -->
+            <div class="auth-tabs">
+                <button class="tab-btn active" onclick="switchTab('login')">Iniciar Sesión</button>
+                <button class="tab-btn" onclick="switchTab('register')">Registrarse</button>
+            </div>
+
+            <!-- Formulario de Inicio de Sesión -->
+            <form id="login-form" class="auth-form active">
+                <div class="input-group">
+                    <label for="login-email">Correo Electrónico</label>
+                    <input type="email" id="login-email" placeholder="tucorreo@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="auth-btn">Ingresar a la Arena</button>
+            </form>
+
+            <!-- Formulario de Registro con Verificación de Identidad -->
+            <form id="register-form" class="auth-form">
+                <div class="input-group">
+                    <label for="reg-user">Nombre de Usuario / Gamertag</label>
+                    <input type="text" id="reg-user" placeholder="Ej. ProGamer_99" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-email">Correo Electrónico</label>
+                    <div class="input-with-action">
+                        <input type="email" id="reg-email" placeholder="tucorreo@example.com" required>
+                        <button type="button" class="action-btn" onclick="sendCode('correo')">Enviar Código</button>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="code-email">Código de Verificación (Correo)</label>
+                    <input type="text" id="code-email" placeholder="Ej. 4589" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-phone">Número Celular</label>
+                    <div class="input-with-action">
+                        <input type="tel" id="reg-phone" placeholder="+57 300 000 0000" required>
+                        <button type="button" class="action-btn" onclick="sendCode('celular')">Enviar SMS</button>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="code-phone">Código de Verificación (SMS)</label>
+                    <input type="text" id="code-phone" placeholder="Ej. 9821" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-id-doc">Subir Cédula o Documento de Identidad (Obligatorio para apostar)</label>
+                    <input type="file" id="reg-id-doc" accept="image/*,application/pdf" required>
+                    <small class="input-hint">Formato aceptado: Imagen o PDF (Obligatorio para validar pagos de dinero real).</small>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-password">Contraseña</label>
+                    <input type="password" id="reg-password" placeholder="••••••••" required>
+                </div>
+
+                <!-- Simulación Captcha No soy un robot -->
+                <div class="captcha-box">
+                    <input type="checkbox" id="robot-check" required>
+                    <label for="robot-check">No soy un robot</label>
+                </div>
+
+                <button type="submit" class="auth-btn">Crear Cuenta y Validar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script para pestañas y simulación de envío de códigos -->
+    <script>
+        function switchTab(tab) {
+            const loginBtn = document.querySelectorAll('.tab-btn')[0];
+            const registerBtn = document.querySelectorAll('.tab-btn')[1];
+            const loginForm = document.getElementById('login-form');
+            const registerForm = document.getElementById('register-form');
+
+            if (tab === 'login') {
+                loginBtn.classList.add('active');
+                registerBtn.classList.remove('active');
+                loginForm.classList.add('active');
+                registerForm.classList.remove('active');
+            } else {
+                registerBtn.classList.add('active');
+                loginBtn.classList.remove('active');
+                registerForm.classList.add('active');
+                loginForm.classList.remove('active');
+            }
+        }
+
+        function sendCode(tipo) {
+            if (tipo === 'correo') {
+                alert('¡Código de verificación enviado a tu correo electrónico!');
+            } else {
+                alert('¡Código SMS enviado a tu número celular!');
+            }
+        }
+    </script>
+</body>
+</html>
