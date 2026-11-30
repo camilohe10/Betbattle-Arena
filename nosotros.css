@@ -1,0 +1,325 @@
+/* =========================================================
+   BASE Y BARRA DE NAVEGACIÓN (COHERENTE CON STYLE.CSS)
+   ========================================================= */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a; /* Fondo oscuro general para contraste */
+    color: #f8fafc;
+    padding-top: 75px; /* Espacio para que el contenido no quede oculto bajo la barra fija */
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    z-index: 1000;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 8px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Botón izquierdo: Logo + "Inicio de sesion" */
+.nav-brand,
+.nav-login {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #1a202c;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.nav-brand:hover,
+.nav-login:hover {
+    background-color: #f1f5f9;
+    border-color: #cbd5e1;
+    color: #0d6efd;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(13, 110, 253, 0.14);
+}
+
+.logo-img {
+    height: 36px;
+    width: auto;
+    max-height: 36px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.nav-brand:hover .logo-img,
+.nav-login:hover .logo-img {
+    transform: scale(1.06);
+}
+
+/* Enlaces centrales */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 500;
+    font-size: 0.92rem;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+    white-space: nowrap;
+}
+
+.nav-menu a:hover {
+    color: #0d6efd;
+    background-color: rgba(13, 110, 253, 0.08);
+}
+
+.nav-menu a.active {
+    color: #0d6efd;
+    font-weight: 600;
+    background-color: rgba(13, 110, 253, 0.1);
+}
+
+/* Botón derecho ("Carro") */
+.nav-cart,
+.btn-carro {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #1a202c;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 6px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #ffffff;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.nav-cart:hover,
+.btn-carro:hover {
+    border-color: #0d6efd;
+    color: #0d6efd;
+    background-color: #f8fafc;
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        padding: 8px 14px;
+        gap: 10px;
+    }
+
+    .nav-menu {
+        gap: 10px;
+    }
+
+    .nav-menu a {
+        font-size: 0.85rem;
+        padding: 5px 7px;
+    }
+
+    .logo-img {
+        height: 30px;
+        max-height: 30px;
+    }
+}
+
+/* =========================================================
+   ESTILOS DE LA PÁGINA "NOSOTROS" (nosotros.html)
+   ========================================================= */
+
+.about-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- Hero Section --- */
+.about-hero {
+    background-color: #1a202c;
+    border: 1px solid rgba(13, 110, 253, 0.3);
+    border-radius: 16px;
+    padding: 50px 30px;
+    text-align: center;
+    margin-bottom: 50px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.about-hero h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+    letter-spacing: 0.5px;
+    color: #f8fafc;
+}
+
+.about-hero .subtitle {
+    color: #0d6efd;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.about-hero p {
+    color: #cbd5e1;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* --- Cuadrícula Misión y Visión --- */
+.mv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.mv-card {
+    background-color: #1a202c;
+    border-radius: 12px;
+    padding: 30px;
+    border-left: 4px solid #0d6efd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.mv-card.vision {
+    border-left-color: #ecc94b;
+}
+
+.mv-card:hover {
+    transform: translateY(-4px);
+}
+
+.mv-card h2 {
+    margin-top: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+.mv-card p {
+    color: #a0aec0;
+    margin-bottom: 0;
+    font-size: 0.96rem;
+    line-height: 1.6;
+}
+
+/* --- Pilares Operativos --- */
+.pillars-section {
+    margin-bottom: 60px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 35px;
+    color: #f8fafc;
+}
+
+.pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.pillar-card {
+    background-color: #1a202c;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pillar-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(13, 110, 253, 0.25);
+}
+
+.pillar-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.pillar-card h3 {
+    color: #ecc94b;
+    margin: 10px 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.pillar-card p {
+    color: #a0aec0;
+    font-size: 0.94rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* --- Banner Llamado a la Acción (CTA) --- */
+.cta-box {
+    background: linear-gradient(135deg, #1a202c 0%, #070a14 100%);
+    border: 1px solid #0d6efd;
+    border-radius: 12px;
+    padding: 35px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.cta-box h2 {
+    color: #f8fafc;
+    margin-top: 0;
+    font-size: 1.45rem;
+    font-weight: 700;
+}
+
+.cta-text {
+    color: #a0aec0;
+    font-size: 0.96rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #0d6efd;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 15px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #3182ce;
+}

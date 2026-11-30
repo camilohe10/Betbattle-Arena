@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado de Apuestas | BetBattle Arena</title>
+    <link rel="stylesheet" href="resultado_Apuestas.css">
+</head>
+<body>
+
+    <!-- Barra de Navegación -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a class="nav-brand nav-login" href="sesion.html">
+                <img src="img/logo.png" alt="BetBattle Arena logo" class="logo-img">
+                <span>Inicio de sesion</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="resultado_Apuestas.html" class="active">Resultado de Apuestas</a>
+                <a href="index.html#preguntas">Preguntas</a>
+            </nav>
+
+            <a class="nav-cart btn-carro" href="sesion.html">
+                <span class="cart-icon" aria-hidden="true">🛒</span>
+                <span>Carro</span>
+                <span class="cart-badge">0</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="results-container">
+
+        <!-- Encabezado y Métricas Simuladas -->
+        <section class="results-hero">
+            <span class="sim-badge">SIMULACIÓN DE RESULTADOS EN VIVO</span>
+            <h1>RESULTADO DE COMPETENCIAS</h1>
+            <p>
+                Consulta el historial simulado de partidas cerradas, marcadores verificados y liquidación de premios en BetBattle Arena.
+            </p>
+
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-label">Partidas Simuladas</span>
+                    <span class="stat-value">12</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Pozo Total Repartido</span>
+                    <span class="stat-value gold">$14,850 USD</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Estado de Liquidación</span>
+                    <span class="stat-value green">100% Verificado</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tarjetas de Últimos Cierres -->
+        <section class="featured-results">
+            <h2 class="section-title">Últimos Cierres Destacados</h2>
+
+            <div class="results-grid">
+                <article class="result-card">
+                    <div class="card-top">
+                        <span class="tournament-tag">Copa BetBattle VIP</span>
+                        <span class="status-pill verified">Liquidado</span>
+                    </div>
+                    <h3>Team Nebula [NBL] vs. Apex Squad</h3>
+                    <p class="match-meta">Battle Royale / Escuadras • Finalizada hace 25 min</p>
+
+                    <div class="score-box">
+                        <div class="competitor winner">
+                            <span class="comp-name">Team Nebula [NBL]</span>
+                            <span class="comp-score">1º Lugar (148 pts)</span>
+                        </div>
+                        <div class="competitor">
+                            <span class="comp-name">Apex Squad</span>
+                            <span class="comp-score">2º Lugar (112 pts)</span>
+                        </div>
+                    </div>
+
+                    <div class="card-footer-info">
+                        <span>Premio / Pozo: <strong>$5,000 USD</strong></span>
+                        <span class="outcome-win">Ganador Confirmado</span>
+                    </div>
+                </article>
+
+                <article class="result-card">
+                    <div class="card-top">
+                        <span class="tournament-tag">Torneo Relámpago 1v1</span>
+                        <span class="status-pill verified">Liquidado</span>
+                    </div>
+                    <h3>AlexPro_99 vs. KaitoZero</h3>
+                    <p class="match-meta">PvP Directo • Finalizada hace 1 hora</p>
+
+                    <div class="score-box">
+                        <div class="competitor winner">
+                            <span class="comp-name">AlexPro_99</span>
+                            <span class="comp-score">3 - 1</span>
+                        </div>
+                        <div class="competitor">
+                            <span class="comp-name">KaitoZero</span>
+                            <span class="comp-score">1 - 3</span>
+                        </div>
+                    </div>
+
+                    <div class="card-footer-info">
+                        <span>Premio / Pozo: <strong>$1,200 USD</strong></span>
+                        <span class="outcome-win">Ganador Confirmado</span>
+                    </div>
+                </article>
+
+                <article class="result-card review-card">
+                    <div class="card-top">
+                        <span class="tournament-tag">Desafío Leyendas</span>
+                        <span class="status-pill review">En Auditoría</span>
+                    </div>
+                    <h3>CyberTitans vs. Valkyrie Gaming</h3>
+                    <p class="match-meta">Estrategia / MOBA • Serie Bo3</p>
+
+                    <div class="score-box">
+                        <div class="competitor winner">
+                            <span class="comp-name">CyberTitans</span>
+                            <span class="comp-score">2 - 0</span>
+                        </div>
+                        <div class="competitor">
+                            <span class="comp-name">Valkyrie Gaming</span>
+                            <span class="comp-score">0 - 2</span>
+                        </div>
+                    </div>
+
+                    <div class="card-footer-info">
+                        <span>Premio / Pozo: <strong>$3,500 USD</strong></span>
+                        <span class="outcome-pending">Validando Replay</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tabla Histórica Simulada -->
+        <section class="history-section">
+            <h2 class="section-title">Historial Simulado de Enfrentamientos</h2>
+
+            <div class="table-wrapper">
+                <table class="results-table">
+                    <thead>
+                        <tr>
+                            <th>ID Partida</th>
+                            <th>Torneo / Evento</th>
+                            <th>Enfrentamiento</th>
+                            <th>Marcador</th>
+                            <th>Ganador</th>
+                            <th>Premio</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#BBA-9041</td>
+                            <td>Copa BetBattle VIP</td>
+                            <td>Team Nebula [NBL] vs. Apex Squad</td>
+                            <td>148 - 112 pts</td>
+                            <td class="highlight-winner">Team Nebula [NBL]</td>
+                            <td class="highlight-gold">$5,000 USD</td>
+                            <td><span class="badge-ok">Pagado</span></td>
+                        </tr>
+                        <tr>
+                            <td>#BBA-9040</td>
+                            <td>Torneo Relámpago 1v1</td>
+                            <td>AlexPro_99 vs. KaitoZero</td>
+                            <td>3 - 1</td>
+                            <td class="highlight-winner">AlexPro_99</td>
+                            <td class="highlight-gold">$1,200 USD</td>
+                            <td><span class="badge-ok">Pagado</span></td>
+                        </tr>
+                        <tr>
+                            <td>#BBA-9039</td>
+                            <td>Desafío Leyendas</td>
+                            <td>CyberTitans vs. Valkyrie Gaming</td>
+                            <td>2 - 0</td>
+                            <td class="highlight-winner">CyberTitans</td>
+                            <td class="highlight-gold">$3,500 USD</td>
+                            <td><span class="badge-wait">Auditoría</span></td>
+                        </tr>
+                        <tr>
+                            <td>#BBA-9038</td>
+                            <td>Liga Nocturna Pro</td>
+                            <td>NovaStrike vs. ShadowFox</td>
+                            <td>16 - 13</td>
+                            <td class="highlight-winner">NovaStrike</td>
+                            <td class="highlight-gold">$2,450 USD</td>
+                            <td><span class="badge-ok">Pagado</span></td>
+                        </tr>
+                        <tr>
+                            <td>#BBA-9037</td>
+                            <td>Arena Clash 2v2</td>
+                            <td>Iron Wolves vs. Rogue Pulse</td>
+                            <td>2 - 1</td>
+                            <td class="highlight-winner">Iron Wolves</td>
+                            <td class="highlight-gold">$1,500 USD</td>
+                            <td><span class="badge-ok">Pagado</span></td>
+                        </tr>
+                        <tr>
+                            <td>#BBA-9036</td>
+                            <td>Clasificatoria Semanal</td>
+                            <td>PixelHunter vs. ZeroLag_CO</td>
+                            <td>0 - 2</td>
+                            <td class="highlight-winner">ZeroLag_CO</td>
+                            <td class="highlight-gold">$1,200 USD</td>
+                            <td><span class="badge-ok">Pagado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Aviso de Simulación -->
+        <section class="sim-disclaimer">
+            <p>
+                <strong>Nota de Prototipo Académico:</strong> Los marcadores, nombres de equipos, montos de premios y estados mostrados en esta vista corresponden a una simulación demostrativa para fines de presentación del proyecto BetBattle Arena.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>© 2026 BetBattle Arena. Todos los derechos reservados. | Registro Simulado de Resultados.</p>
+    </footer>
+
+</body>
+</html>
